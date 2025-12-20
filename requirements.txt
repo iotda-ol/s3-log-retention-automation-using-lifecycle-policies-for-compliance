@@ -1,0 +1,34 @@
+# Python Dependencies for S3 Log Retention Automation
+
+# AWS SDK
+boto3>=1.28.0
+botocore>=1.31.0
+
+# Configuration and data handling
+pyyaml>=6.0
+python-dotenv>=1.0.0
+
+# CLI utilities
+click>=8.1.0
+colorama>=0.4.6
+
+# Logging and monitoring
+python-json-logger>=2.0.7
+
+# Data validation
+jsonschema>=4.19.0
+
+# Testing (optional, for development)
+pytest>=7.4.0
+pytest-cov>=4.1.0
+pytest-mock>=3.11.0
+moto>=4.2.0  # AWS service mocking
+
+# Code quality (optional, for development)
+black>=23.9.0
+pylint>=2.17.0
+flake8>=6.1.0
+mypy>=1.5.0
+
+# Type hints
+types-boto3>=1.0.2
